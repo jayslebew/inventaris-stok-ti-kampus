@@ -49,7 +49,7 @@
             @csrf
             <div class="form-group">
                 <label class="form-label" for="email">Username (Gmail) <span class="req">*</span></label>
-                <input type="email" id="email" name="email" class="form-control" value="{{ old('email') }}" placeholder="contoh: admin@gmail.com" autocomplete="off" required autofocus>
+                <input type="email" id="email" name="email" class="form-control" value="{{ old('email') }}" placeholder="Masukkan alamat Gmail Anda" autocomplete="off" required autofocus>
             </div>
 
             <div class="form-group">
@@ -64,12 +64,6 @@
 
         <div class="auth-switch">
             Belum memiliki akun User? <a href="{{ route('register') }}">Daftar di sini</a>
-        </div>
-
-        <div class="demo-panel">
-            <strong>Akun Demo (Laravel Bcrypt Hash):</strong><br>
-            &bull; Admin: <code>admin@gmail.com</code> / <code>123456</code><br>
-            &bull; User: <code>user@gmail.com</code> / <code>123456</code>
         </div>
     </div>
     <script src="{{ asset('js/ui-3d.js?v=8') }}"></script>
